@@ -44,8 +44,8 @@ GBM approach informed by the author's prior prediction-market modelling;
 all code in this repo is new.
 
 ## Roadmap to 15 Dec
-- [ ] Live key wired + holder/security endpoints (Analyst)
+- [x] Live key wired + holder/security endpoints (Analyst)
 - [x] Web UI (EN/AR toggle + RTL, sample/live, local decision log) — `tailrisk/web.py`, stdlib only
 - [ ] Trending-pool watchlist
 - [ ] Backtest: did flagged tokens actually draw down? (survivorship-aware)
-- [ ] Screenshots/GIFs + 3-min demo video
+- [x] Screenshots + demo video (91s, TTS narration)
